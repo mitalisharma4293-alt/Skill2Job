@@ -1,0 +1,8 @@
+.env
+backend/.env
+backend/node_modules/
+_backup_original/
+skill2job-upload/
+node_modules/
+.env.*
+backend/.env.*

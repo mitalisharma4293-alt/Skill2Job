@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: skill2job
+    runtime: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: npm start
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false

@@ -1,0 +1,10 @@
+{
+  "name": "skill2job",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Career platform for BTech CSE students",
+  "scripts": {
+    "start": "node server.js",
+    "test": "cd backend && node --test"
+  }
+}

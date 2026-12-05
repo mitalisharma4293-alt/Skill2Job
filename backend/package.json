@@ -1,0 +1,14 @@
+{
+  "name": "skill2job-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skill2Job web server: website, live job search and AI guidance",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}
